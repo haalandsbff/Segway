@@ -1,0 +1,576 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/ahmed/Downloads/ex23_testing
+vA2D_intf
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1763955666
+!i10b 1
+!s100 `LnT0HBOMzf<e>T`O7^V>1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ibc7Fg[OPY8[3HA:]VjFYR3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z4 dC:/Users/ahmed/Desktop/ECE551/project_mine
+Z5 w1763941013
+8C:/Users/ahmed/Desktop/ECE551/project_mine/A2D_intf.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/A2D_intf.sv
+!i122 25
+L0 2 141
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1763955666.000000
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/A2D_intf.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/A2D_intf.sv|
+!i113 1
+Z8 o-work work -sv
+Z9 tCvgOpt 0
+n@a2@d_intf
+vADC128S_FC
+R0
+R1
+!i10b 1
+!s100 n1UPndo6Ol_azTTf4hd=N2
+R2
+IV5NZ`BOO3C0_XNR>GK4V83
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/ADC128S_FC.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/ADC128S_FC.sv
+!i122 26
+L0 1 114
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/ADC128S_FC.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/ADC128S_FC.sv|
+!i113 1
+R8
+R9
+n@a@d@c128@s_@f@c
+vAuth_blk
+R0
+R1
+!i10b 1
+!s100 1IZa9IbEcg;0_DFD;AnaA0
+R2
+II6^dIVj=;MYNe0MadVf?U0
+R3
+S1
+R4
+w1762151215
+8C:/Users/ahmed/Desktop/ECE551/project_mine/Auth_blk.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/Auth_blk.sv
+!i122 27
+L0 1 88
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/Auth_blk.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/Auth_blk.sv|
+!i113 1
+R8
+R9
+n@auth_blk
+vbalance_cntrl
+R0
+R1
+!i10b 1
+!s100 eCm3fP]2[^:bUN4Q97]NF2
+R2
+I9djVFGjoh7SV:^1`7X<z63
+R3
+S1
+R4
+w1761583056
+8C:/Users/ahmed/Desktop/ECE551/project_mine/balance_cntrl.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/balance_cntrl.sv
+!i122 28
+L0 1 50
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/balance_cntrl.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/balance_cntrl.sv|
+!i113 1
+R8
+R9
+vinert_intf
+R0
+Z10 !s110 1763955667
+!i10b 1
+!s100 WGn7U<kFaCU_bD:UTM^bY2
+R2
+IXl7?nBNAnFhNg7HQVDM^<1
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/inert_intf.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/inert_intf.sv
+!i122 29
+L0 1 215
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/inert_intf.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/inert_intf.sv|
+!i113 1
+R8
+R9
+vinertial_integrator
+R0
+R10
+!i10b 1
+!s100 d=C4SzdPZFM[k50=d@;Ga3
+R2
+Inj;C>R=P>ekA;Rfa[0gGT0
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/inertial_integrator.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/inertial_integrator.sv
+!i122 30
+L0 7 83
+R6
+r1
+!s85 0
+31
+Z11 !s108 1763955667.000000
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/inertial_integrator.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/inertial_integrator.sv|
+!i113 1
+R8
+R9
+vmtr_drv
+R0
+R10
+!i10b 1
+!s100 7GEG`fk;9kc9eb3XiY6oz0
+R2
+I8kfHLfCKBKFaF?b:iHQEC0
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/mtr_drv.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/mtr_drv.sv
+!i122 31
+L0 1 138
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/mtr_drv.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/mtr_drv.sv|
+!i113 1
+R8
+R9
+vPID
+R0
+R10
+!i10b 1
+!s100 ;hl]R439`Wk5@]Z0YVfYn2
+R2
+Ia40N4cL][?UebUdAjIIF83
+R3
+S1
+R4
+w1762216369
+8C:/Users/ahmed/Desktop/ECE551/project_mine/PID.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/PID.sv
+!i122 32
+Z12 L0 1 133
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/PID.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/PID.sv|
+!i113 1
+R8
+R9
+n@p@i@d
+vpiezo_drv
+R0
+R10
+!i10b 1
+!s100 UDadaSJRYHV[Y_?Y`[bY60
+R2
+I;E6J:JmhZGBI?i6^z;K5n1
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/piezo_drv.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/piezo_drv.sv
+!i122 33
+L0 9 434
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/piezo_drv.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/piezo_drv.sv|
+!i113 1
+R8
+R9
+vPWM11
+R0
+R10
+!i10b 1
+!s100 Zj?lJnSek>EVccGkZ=2210
+R2
+I8VFFLZT1NA8UU]cI`1lFR3
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/PWM11.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/PWM11.sv
+!i122 34
+L0 1 60
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/PWM11.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/PWM11.sv|
+!i113 1
+R8
+R9
+n@p@w@m11
+vrst_synch
+R0
+R10
+!i10b 1
+!s100 eT:9?in>Rj[1Bm0>lU@MZ2
+R2
+ICRi<TC857[Vch8G@d`jOH1
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/rst_synch.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/rst_synch.sv
+!i122 35
+L0 1 26
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/rst_synch.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/rst_synch.sv|
+!i113 1
+R8
+R9
+vSegway
+R0
+R10
+!i10b 1
+!s100 nXHhRNI3F?[D:n3QiaW5U2
+R2
+IZ?lJ<_R5VOzggRRn14_6k1
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/Segway.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/Segway.sv
+!i122 36
+L0 1 102
+R6
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/Segway.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/Segway.sv|
+!i113 1
+R8
+R9
+n@segway
+vSegway_tb
+R0
+R10
+!i10b 1
+!s100 0^3N0?68K6HVlo[ZT9Tm:3
+R2
+IY<gOnZ>_hNEgA7a45Qz<h0
+R3
+S1
+R4
+w1763955440
+8C:/Users/ahmed/Desktop/ECE551/project_mine/Segway_tb.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/Segway_tb.sv
+Ftask_tb.sv
+!i122 37
+L0 1 175
+R6
+r1
+!s85 0
+31
+R11
+!s107 task_tb.sv|C:/Users/ahmed/Desktop/ECE551/project_mine/Segway_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/Segway_tb.sv|
+!i113 1
+R8
+R9
+n@segway_tb
+vSegwayMath
+R0
+Z13 !s110 1763955668
+!i10b 1
+!s100 ieekNP=4F?`GhWfmzJGJ02
+R2
+IJc?VSe^T3?OIjLLRM0IH>0
+R3
+S1
+R4
+w1761696843
+8C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayMath.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/SegwayMath.sv
+!i122 38
+L0 1 136
+R6
+r1
+!s85 0
+31
+Z14 !s108 1763955668.000000
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayMath.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayMath.sv|
+!i113 1
+R8
+R9
+n@segway@math
+vSegwayModel
+R0
+R13
+!i10b 1
+!s100 iz^E?Y=h=5@SlL;FS;BlO2
+R2
+Ibah=W_;:3N_C3RzGOkcoe1
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayModel.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/SegwayModel.sv
+!i122 39
+L0 1 454
+R6
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayModel.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/SegwayModel.sv|
+!i113 1
+R8
+R9
+n@segway@model
+vSPI_ADC128S
+R0
+R13
+!i10b 1
+!s100 93oj0i;UV@::cHMPGHMJ>1
+R2
+I2kX49nTi8SOkVFIEnkn;A2
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_ADC128S.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/SPI_ADC128S.sv
+!i122 40
+L0 1 140
+R6
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_ADC128S.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_ADC128S.sv|
+!i113 1
+R8
+R9
+n@s@p@i_@a@d@c128@s
+vSPI_mnrch
+R0
+R13
+!i10b 1
+!s100 J[Z1HfM84bSW9Rh>1;An71
+R2
+I`;f4;cU2E5UQ_i?[I]eI01
+R3
+S1
+R4
+w1762134554
+8C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_mnrch.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/SPI_mnrch.sv
+!i122 41
+L0 1 162
+R6
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_mnrch.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/SPI_mnrch.sv|
+!i113 1
+R8
+R9
+n@s@p@i_mnrch
+vsteer_en
+R0
+R13
+!i10b 1
+!s100 n9H9^nfBzG5GSB7lTkf;m2
+R2
+I62iCGM;F5GEa6Ud:f7Jce1
+R3
+S1
+R4
+w1763946296
+8C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/steer_en.sv
+!i122 42
+L0 1 95
+R6
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en.sv|
+!i113 1
+R8
+R9
+vsteer_en_SM
+R0
+R13
+!i10b 1
+!s100 9CGiDJ]9hO^FU1J1<NcT02
+R2
+ISUWn=[k9Mlo7Gh?@CeIi_2
+R3
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en_SM.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/steer_en_SM.sv
+!i122 43
+L0 1 90
+R6
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en_SM.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/steer_en_SM.sv|
+!i113 1
+R8
+R9
+nsteer_en_@s@m
+Xtask_tb_sv_unit
+R0
+Z15 !s110 1763955669
+V]5VbGgW9]B96VEG482CXT1
+r1
+!s85 0
+!i10b 1
+!s100 >J>X;0=z[b8z>DNzYAS342
+I]5VbGgW9]B96VEG482CXT1
+!i103 1
+S1
+R4
+R5
+8C:/Users/ahmed/Desktop/ECE551/project_mine/task_tb.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/task_tb.sv
+!i122 44
+L0 1 0
+R6
+31
+R14
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/task_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/task_tb.sv|
+!i113 1
+R8
+R9
+vUART_rx
+R0
+R15
+!i10b 1
+!s100 [Kn8JEGh2YG;[EDhdkHjh1
+R2
+IWk47OSS2eCOOCX>9RY[hk1
+R3
+S1
+R4
+w1761881720
+8C:/Users/ahmed/Desktop/ECE551/project_mine/UART_rx.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/UART_rx.sv
+!i122 45
+L0 1 150
+R6
+r1
+!s85 0
+31
+Z16 !s108 1763955669.000000
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/UART_rx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/UART_rx.sv|
+!i113 1
+R8
+R9
+n@u@a@r@t_rx
+vUART_tx
+R0
+R15
+!i10b 1
+!s100 i`DAen1S4Wd;lE4mG:Yig1
+R2
+ILTY20zW9D[:nBJS`B8?C52
+R3
+S1
+R4
+w1762213131
+8C:/Users/ahmed/Desktop/ECE551/project_mine/UART_tx.sv
+FC:/Users/ahmed/Desktop/ECE551/project_mine/UART_tx.sv
+!i122 46
+R12
+R6
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/ahmed/Desktop/ECE551/project_mine/UART_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/ahmed/Desktop/ECE551/project_mine/UART_tx.sv|
+!i113 1
+R8
+R9
+n@u@a@r@t_tx
